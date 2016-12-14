@@ -6,6 +6,6 @@ Welcome to the documents wiki!
  * New Test
 2. **Batch**
  * [Flow](/2Pay-nor/documents/wiki/Batch-Flow)
- * Tabelle
+ * [Tabelle](/2Pay-nor/documents/wiki/Tabelle-BATCH)
  * Tickets
  * Post Rendicontazioni
