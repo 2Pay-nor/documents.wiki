@@ -13,6 +13,7 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 | 1 | batch | 20161214 | 852.00 |                |file.txt |rend-conto-moneta|7|1|
 | 2 | batch | 20161214 | 852.00 |                |file.xml |bank-in|7|1|
 
+>
 *id*: id univoco della tabella   
 *userinsert*: ccard batch, batch, withdraw, ...   
 *date_yyyymmdd*: data nel formato yyyymmdd ricavata tramite il bankFile dai file di batch xml e txt   
@@ -31,6 +32,7 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 | 1 | 48 |Ordinante:...|IT64S03599018002P0009999124|20.00|json|1|7|
 | 2 | 48 |Ordinante:...|IT64S03599018002P0009999124|30.00|json|1|7|
 
+>
 *id*: id univoco della tabella  
 *causale*: tipologia del movimento   
 *description*: descrizione estratta dla file txt  
