@@ -39,8 +39,8 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *iban*: iban dell'utenza coinvolta nel movimento  
 *importomovimento*: importo del movimento  
 *json*: campo testo contenente un json con le relative inormazioni  
-*status*: stato di avanzamento del moviemnto
-*idbankfile*: id di un elemento della tabella core_bank_file in cui nella colonna *nome_file* è lincato il file txt relativo al batch.  
+*status*: stato di avanzamento del moviemnto  
+*idbankfile*: id di un elemento della tabella core_bank_file in cui nella colonna *nome_file* è lincato il file txt relativo al batch  
 
 
 **batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
@@ -58,9 +58,9 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *json*: campo testo contenente un json con le relative inormazioni   
 *status*: stato di avanzamento del moviemnto  
 *idaccount*: id dell'utenza associata al moviemento  
-*idbankfile*: id di un elemento della tabella core_bank_file in cui nella colonna *nome_file* è lincato il file xml relativo al batch  
-*idbatchdaily*: id della tabella batch_daily corrispondente
-*idbatchticket*: id della tabella batch_ticket se presenti errori segnalati tramite ticket
+*idbankfile*: id riferito alla tabella core_bank_file in cui nella colonna *nome_file* è lincato il file xml relativo al batch  
+*idbatchdaily*: id riferito alla tabella batch_daily corrispondente  
+*idbatchticket*: id della tabella batch_ticket se presenti errori segnalati tramite ticket 
 
 
 Nel file BatchPostRendicontazioni.java tra le righe 147-175 tramite due for annidati cicliamo il contenuto delle tabelle *batch_daily* con *batch_incoming* per trovare le corrispondenze tra i file txt ed xml per i movimenti da effettuare in riferimento alla CAUSALE_48.   
