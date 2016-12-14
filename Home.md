@@ -7,5 +7,5 @@ Welcome to the documents wiki!
 2. **Batch**
  * [Flow](/2Pay-nor/documents/wiki/Batch-Flow)
  * [Tabelle](/2Pay-nor/documents/wiki/Tabelle-BATCH)
- * Tickets
+ * [Tickets](/2Pay-nor/documents/wiki/Batch-Tickets)
  * Post Rendicontazioni
