@@ -35,6 +35,10 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *causale*: tipologia del movimento   
 *description*: descrizione estratta dla file txt  
 *iban*: iban dell'utenza coinvolta nel movimento  
+*importomovimento*: importo del movimento  
+*json*: campo testo contenente un json con le relative inormazioni  
+*status*: stato di avanzamento del moviemnto
+*idbankfile*: id di un elemento della tabella core_bank_file in cui nella colonna *nome_file* è lincato il file txt relativo al batch.  
 
 
 **batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
