@@ -5,7 +5,7 @@ Welcome to the documents wiki!
  * Old Test
  * New Test
 2. **Batch**
- * [Flow](/Batch-Flow)
+ * [Flow](/documents/wiki/Batch-Flow)
  * Tabelle
  * Tickets
  * Post Rendicontazioni
