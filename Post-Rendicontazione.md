@@ -63,5 +63,8 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *idbatchticket*: id della tabella batch_ticket se presenti errori segnalati tramite ticket 
 
 
-Nel file BatchPostRendicontazioni.java tra le righe 147-175 tramite due for annidati cicliamo il contenuto delle tabelle *batch_daily* con *batch_incoming* per trovare le corrispondenze tra i file txt ed xml per i movimenti da effettuare in riferimento alla CAUSALE_48.   
+Nel file BatchPostRendicontazioni.java tra le righe 147-175 tramite due for annidati cicliamo il contenuto delle tabelle *batch_daily* con *batch_incoming* per trovare le corrispondenze tra i file txt ed xml per i movimenti da effettuare in riferimento alla CAUSALE_48. Le corrispondenze trovate vengono memorizzate nella variabile listaBatchDailyIdAccoppiati:
+```
+List<Long> listaBatchDailyIdAccoppiati = new ArrayList<Long>();
+```
 
