@@ -32,6 +32,11 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 | 2 | 48 |Ordinante:...|IT64S03599018002P0009999124|30.00|json|1|7|
 
 *id*: id univoco della tabella  
+*causale*: tipologia del movimento   
+*description*: descrizione estratta dla file txt  
+*iban*: iban dell'utenza coinvolta nel movimento  
+
+
 **batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
 
 |id |userinsert|date_yyyymmdd|importo_totale|json|nome_file|tipo_flusso|num_movimenti|status|
