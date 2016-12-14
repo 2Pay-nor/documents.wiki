@@ -24,6 +24,7 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *status*: status attuale del batch in questione   
 
 
-batch_daili è creata dal file di batch txt nel file BatchRendicontazioni.java
-batch_incoming è creata dal file batch xml nel file BatchBonificiInput.java
+batch_daily è creata dalla lista movimenti presenti nel file di batch txt nel file BatchRendicontazioni.java   
+batch_incoming è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
+
 
