@@ -1,17 +1,27 @@
 Post RendicontazioneHome
 
-Analizziamo in dettaglio un aspetto delle tabelle:
+Analizziamo in dettaglio la post rendicontazione che coinvolge le tabelle:
  * core_bank_file
  * batch_daily
  * batch_incoming
 
 
-Le colonne di interesse di *core_bank_file* sono:
+Durante la procedura di un batch vengono create due righe nella tabella *core_bank_file* in cui le colonne di interesse risultano:
 
 |id |userinsert|date_yyyymmdd|importo_totale|json|nome_file|tipo_flusso|num_movimenti|status|
 |---|---------:|------------:|-------------:|---:|------------:|------:|------------:|-----:|
-| 1 | batch | 20161214 | 852.00 |                |.xml or .txt |bank-in|7|1|
+| 1 | batch | 20161214 | 852.00 |                |file.txt |rend-conto-moneta|7|1|
+| 2 | batch | 20161214 | 852.00 |                |file.xml |bank-in|7|1|
 
+*id*: id univoco della tabella   
+*userinsert*: ccard batch, batch, withdraw, ...   
+*date_yyyymmdd*: data nel formato yyyymmdd ricavata tramite il bankFile dai file di batch xml e txt   
+*importo_totale*: l'importo totale dei movimenti ricavato dai file di batch   
+*json*: campo testo contenente un json in cui sono memorizzate varie informazioni relative ai movimenti da effettuare
+*nome_file*: percorso e nome del file di batch parsato
+*tipo_flusso*: tipo del movimento
+*num_movimenti*: numero dei movimenti da effettuare
+*status*: status attuale del batch in questione
 
 
 batch_daili è creata dal file di batch txt nel file BatchRendicontazioni.java
