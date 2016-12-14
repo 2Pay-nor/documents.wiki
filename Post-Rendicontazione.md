@@ -25,10 +25,10 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 
 
 **batch_daily** è creata dalla lista movimenti presenti nel file di batch txt nel file BatchRendicontazioni.java   
-|id |causale|description|iban|importomovimento|json|status|idbankfile|
-|---|---------:|------------:|-------------:|---:|------------:|------:|------------:|-----:|
-| 1 | 48 | 20161214 | Ordinante: Nome Cogom... | IT64S03599018002P0009999124 | 20.00 | jeson text|1|1|
-| 2 | 48 | 20161214 | Ordinante: Nome Cogom... | IT64S03599018002P0009999124 | 30.00 | jeson text|1|1|
+|id |causale|description|iban|importomovimento|json|status|idbankfile|   
+|---|---------:|------------:|-------------:|---:|------------:|------:|------------:|-----:|   
+| 1 | 48 | 20161214 | Ordinante: Nome Cogom... | IT64S03599018002P0009999124 | 20.00 | jeson text|1|1|   
+| 2 | 48 | 20161214 | Ordinante: Nome Cogom... | IT64S03599018002P0009999124 | 30.00 | jeson text|1|1|   
 
 *id*: id univoco della tabella  
 **batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
