@@ -29,8 +29,8 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 
 |id |causale|description|iban|importomovimento|json|status|idbankfile|
 |---|------:|----------:|---:|---------------:|---:|-----:|---------:|
-| 1 | 48 |Ordinante:...|IT64S03599018002P0009999124|20.00|json|1|7|
-| 2 | 48 |Ordinante:...|IT64S03599018002P0009999124|30.00|json|1|7|
+| 1 | 48 |Ordinante:...|IT64S03599018002P0009999124|20.00|json|1|1|
+| 2 | 48 |Ordinante:...|IT64S03599018002P0009999124|30.00|json|1|1|
 
 >
 *id*: id univoco della tabella  
@@ -47,10 +47,21 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 
 |id |userinsert|iban|importomovimento|json|status|idaccount|idbankfile|idbatchdaily|idbatchticket|
 |---|---------:|---:|---------------:|---:|-----:|--------:|---------:|-----------:|------------:|
-| 1 | batch | 20161214 | 852.00 |                |file.txt |rend-conto-moneta|7|1| |
-| 2 | batch | 20161214 | 852.00 |                |file.xml |bank-in|7|1| |
+| 1 |batchBonificiInput|IT64S03599018002P0009999124|852.00|json|1|58|2|1||
+| 2 |batchBonificiInput|IT64S03599018002P0009999124|852.00|json|1|58|2|2||
 
+>
 *id*: id univoco della tabella  
+*userinsert*: nome del file che ha creato la riga batch_incoming, in questo caso il file batchBonificiInput.java   
+*iban*: iban dell'utenza coinvolta nel movimento  
+*importomovimento*: importo del movimento 
+*json*: campo testo contenente un json con le relative inormazioni   
+*status*: stato di avanzamento del moviemnto  
+*idaccount*: id dell'utenza associata al moviemento  
+*idbankfile*: id di un elemento della tabella core_bank_file in cui nella colonna *nome_file* è lincato il file xml relativo al batch  
+*idbatchdaily*: id della tabella batch_daily corrispondente
+*idbatchticket*: id della tabella batch_ticket se presenti errori segnalati tramite ticket
+
 
 Nel file BatchPostRendicontazioni.java tra le righe 147-175 tramite due for annidati cicliamo il contenuto delle tabelle *batch_daily* con *batch_incoming* per trovare le corrispondenze tra i file txt ed xml per i movimenti da effettuare in riferimento alla CAUSALE_48.   
 
