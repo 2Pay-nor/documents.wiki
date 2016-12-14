@@ -17,11 +17,11 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *userinsert*: ccard batch, batch, withdraw, ...   
 *date_yyyymmdd*: data nel formato yyyymmdd ricavata tramite il bankFile dai file di batch xml e txt   
 *importo_totale*: l'importo totale dei movimenti ricavato dai file di batch   
-*json*: campo testo contenente un json in cui sono memorizzate varie informazioni relative ai movimenti da effettuare
-*nome_file*: percorso e nome del file di batch parsato
-*tipo_flusso*: tipo del movimento
-*num_movimenti*: numero dei movimenti da effettuare
-*status*: status attuale del batch in questione
+*json*: campo testo contenente un json in cui sono memorizzate varie informazioni relative ai movimenti da effettuare   
+*nome_file*: percorso e nome del file di batch parsato   
+*tipo_flusso*: tipo del movimento   
+*num_movimenti*: numero dei movimenti da effettuare   
+*status*: status attuale del batch in questione   
 
 
 batch_daili è creata dal file di batch txt nel file BatchRendicontazioni.java
