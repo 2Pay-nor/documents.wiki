@@ -24,7 +24,7 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 *status*: status attuale del batch in questione   
 
 
-batch_daily è creata dalla lista movimenti presenti nel file di batch txt nel file BatchRendicontazioni.java   
-batch_incoming è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
-
+**batch_daily** è creata dalla lista movimenti presenti nel file di batch txt nel file BatchRendicontazioni.java   
+**batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
+Nel file BatchPostRendicontazioni.java tra le righe 147-175 tramite due for annidati cicliamo il contenuto delle tabelle *batch_daily* con *batch_incoming* per trovare le corrispondenze tra i file txt ed xml per i movimenti da effettuare in riferimento alla CAUSALE_48.   
 
