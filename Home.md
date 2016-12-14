@@ -5,7 +5,7 @@ Welcome to the documents wiki!
  * Old Test
  * New Test
 2. **Batch**
- * [Flow](/documents/wiki/Batch-Flow)
+ * [Flow](/2Pay-nor/documents/wiki/Batch-Flow)
  * Tabelle
  * Tickets
  * Post Rendicontazioni
