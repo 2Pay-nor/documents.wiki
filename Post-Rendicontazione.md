@@ -26,15 +26,10 @@ Durante la procedura di un batch vengono create due righe nella tabella *core_ba
 
 **batch_daily** è creata dalla lista movimenti presenti nel file di batch txt nel file BatchRendicontazioni.java   
 
-|id|causale|description|iban|importomovimento|json|status|idbankfile|
-|--|------:|----------:|---:|---------------:|---:|-----:|---------:|
-| 1 | 48 | Ordinante: Nome Cogom...| IT64S03599018002P0009999124 | 20.00 | jeson text| 1 | 1 |
-| 2 | 48 | Ordinante: Nome Cogom...| IT64S03599018002P0009999124 | 30.00 | jeson text| 1 | 1 |
-
-|id |userinsert|date_yyyymmdd|importo_totale|json|nome_file|tipo_flusso|num_movimenti|status|
-|---|---------:|------------:|-------------:|---:|------------:|------:|------------:|-----:|
-| 1 | batch | 20161214 | 852.00 |                |file.txt |rend-conto-moneta|7|1|
-| 2 | batch | 20161214 | 852.00 |                |file.xml |bank-in|7|1|
+|id |causale|description|iban|importomovimento|json|status|idbankfile|
+|---|------:|----------:|---:|---------------:|---:|-----:|---------:|
+| 1 | 48 |Ordinante:...|IT64S03599018002P0009999124|20.00|json|1|7|
+| 2 | 48 |Ordinante:...|IT64S03599018002P0009999124|30.00|json|1|7|
 
 *id*: id univoco della tabella  
 **batch_incoming** è creata dalla lista dei movimenti presenti nel file batch xml nel file BatchBonificiInput.java   
