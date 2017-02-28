@@ -21,7 +21,7 @@ EXP_CMS = _Conto Moneta Sospesi Atteso_
 INIT_CMT = _Conto Moneta Transito Iniziale_  
 EXP_CMT = _Conto Moneta Transito Atteso_   
 
-**EXP_COT = INIT_COT + causale_68 - causale_16** 
-**EXP_CM = INIT_CM - causale_68 + causale_16 - causale_Z7 - causale_48 + causale_26**
+**EXP_COT = INIT_COT + causale_68 - causale_16**  
+**EXP_CM = INIT_CM - causale_68 + causale_16 - causale_Z7 - causale_48 + causale_26**  
 **EXP_CMS = INIT_CMS + causale_Z7**  
 **EXP_CMT = INIT_CMT - causale_26**  
