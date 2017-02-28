@@ -11,9 +11,9 @@ Dal file _txt_ ricaviamo le causali per le varie transazioni:
 * causale_Z7 = _somma degli importi relativi alle causali Z7_
 * causale_48 = _somma degli importi relativi alle causali 48_
 
-Le verifiche che vengono effettuate nel test sono:   
-* INIT_COT = _Conto Ordinario Transito Iniziale_
-* EXP_COT = _Conto Ordinario Transito Atteso_  
+* Le verifiche che vengono effettuate nel test sono:   
+INIT_COT = _Conto Ordinario Transito Iniziale_
+EXP_COT = _Conto Ordinario Transito Atteso_  
 **EXP_COT = INIT_COT + causale_68 - causale_16**  
 
 * INIT_COT = _Conto Ordinario Transito Iniziale_
