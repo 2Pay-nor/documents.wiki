@@ -1,6 +1,7 @@
 Caricati correttamente i file di batch con estensione rispettivamente
 **txt**
-**xml**
+ed
+**xml**,
 inizia la procedura di batch.
 
 Dal file txt ricaviamo le causali per le varie transazioni.
