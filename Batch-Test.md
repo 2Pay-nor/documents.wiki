@@ -4,12 +4,12 @@ ed
 **xml**,   
 inizia la procedura di batch.
 
-Dal file _txt_ ricaviamo le causali per le varie transazioni:   
-* causale_68 = _somma degli importi relativi alle causali 68_
-* causale_16 = _somma degli importi relativi alle causali 16_
-* causale_26 = _somma degli importi relativi alle causali 26_
-* causale_Z7 = _somma degli importi relativi alle causali Z7_
-* causale_48 = _somma degli importi relativi alle causali 48_
+* Dal file _txt_ ricaviamo le causali per le varie transazioni:   
+causale_68 = _somma degli importi relativi alle causali 68_
+causale_16 = _somma degli importi relativi alle causali 16_
+causale_26 = _somma degli importi relativi alle causali 26_
+causale_Z7 = _somma degli importi relativi alle causali Z7_
+causale_48 = _somma degli importi relativi alle causali 48_
 
 * Le verifiche che vengono effettuate nel test sono:   
 INIT_COT = _Conto Ordinario Transito Iniziale_
