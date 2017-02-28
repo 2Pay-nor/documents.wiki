@@ -16,6 +16,14 @@ INIT_COT = _Conto Ordinario Transito Iniziale_
 EXP_COT = _Conto Ordinario Transito Atteso_    
 **EXP_COT = INIT_COT + causale_68 - causale_16**  
 
-* INIT_COT = _Conto Ordinario Transito Iniziale_
-* EXP_COT = _Conto Ordinario Transito Atteso_
-**EXP_COT = INIT_COT + causale_68 - causale_16**
+INIT_COT = _Conto Ordinario Transito Iniziale_  
+EXP_COT = _Conto Ordinario Transito Atteso_    
+**EXP_COT = INIT_COT + causale_68 - causale_16** 
+
+INIT_COT = _Conto Ordinario Transito Iniziale_  
+EXP_COT = _Conto Ordinario Transito Atteso_    
+**EXP_COT = INIT_COT + causale_68 - causale_16** 
+
+INIT_COT = _Conto Ordinario Transito Iniziale_  
+EXP_COT = _Conto Ordinario Transito Atteso_    
+**EXP_COT = INIT_COT + causale_68 - causale_16** 
